@@ -1,5 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "published": "2026-12-25",
-  "notes": "Bản Việt hoá v1.0.0 — đã hỗ trợ tự động cập nhật."
+  "notes": "Bản cập nhật v1.0.1: chuẩn hoá cách xưng hô của Okabe với Luka, Faris, Suzuha; sửa một số câu xưng hô chưa thống nhất của Kurisu, Faris, Moeka và Nakabachi.",
+  "delta_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.1/SgreViPatch_delta_v1.0.1.zip",
+  "delta_size": 23763438,
+  "delta_sha256": "590146c1ef496da0b919a6eaa60fd360b100b979773abe76c5be896827d2ecd2",
+  "full_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.1/SteinsGate_REBOOT_VietHoa_Installer_v1.0.1.exe",
+  "full_size": 418930246,
+  "full_sha256": "5f925de27e9700ce1996bfc9f59d1187733e5f143d098db22463c540948c943a"
 }
