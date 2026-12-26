@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "published": "2026-12-25",
-  "notes": "Bản cập nhật v1.0.1: chuẩn hoá cách xưng hô của Okabe với Luka, Faris, Suzuha; sửa một số câu xưng hô chưa thống nhất của Kurisu, Faris, Moeka và Nakabachi.",
-  "delta_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.1/SgreViPatch_delta_v1.0.1.zip",
-  "delta_size": 23763438,
-  "delta_sha256": "590146c1ef496da0b919a6eaa60fd360b100b979773abe76c5be896827d2ecd2",
-  "full_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.1/SteinsGate_REBOOT_VietHoa_Installer_v1.0.1.exe",
-  "full_size": 418930246,
-  "full_sha256": "5f925de27e9700ce1996bfc9f59d1187733e5f143d098db22463c540948c943a"
+  "version": "1.0.2",
+  "published": "2026-12-26",
+  "notes": "Bản cập nhật v1.0.2: rà soát cách xưng hô của Okabe — chỉ dùng “ta” khi tự lẩm bẩm một mình hoặc gọi điện thoại giả, còn khi nói với người khác dùng “tôi”.",
+  "delta_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.2/SgreViPatch_delta_v1.0.2.zip",
+  "delta_size": 23763517,
+  "delta_sha256": "27bcef5ba1cb68fcae49204cbeeea1ae21ca8e883d4a3791d4b921510fb5a5a4",
+  "full_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.2/SteinsGate_REBOOT_VietHoa_Installer_v1.0.2.exe",
+  "full_size": 418930298,
+  "full_sha256": "cf23780e7bce66af1c0b2322b57f976f2e084d6119be2d98000eda76ed206262"
 }
