@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "published": "2026-12-26",
-  "notes": "Bản cập nhật v1.0.2: rà soát cách xưng hô của Okabe — chỉ dùng “ta” khi tự lẩm bẩm một mình hoặc gọi điện thoại giả, còn khi nói với người khác dùng “tôi”.",
-  "delta_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.2/SgreViPatch_delta_v1.0.2.zip",
-  "delta_size": 23763517,
-  "delta_sha256": "27bcef5ba1cb68fcae49204cbeeea1ae21ca8e883d4a3791d4b921510fb5a5a4",
-  "full_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.2/SteinsGate_REBOOT_VietHoa_Installer_v1.0.2.exe",
-  "full_size": 418930298,
-  "full_sha256": "cf23780e7bce66af1c0b2322b57f976f2e084d6119be2d98000eda76ed206262"
+  "version": "1.0.3",
+  "published": "2026-12-27",
+  "notes": "Bản cập nhật v1.0.3: sửa 6 nhóm lỗi xưng hô và thuật ngữ — Tennouji dùng “mày/tao”, Suzuha–Nae dùng “chị/em”, Okabe tự thoại dùng “ngươi/ta”, đổi “Cánh cửa của Đá Định mệnh” thành “Steins Gate”, Okabe gọi Luka là “anh/em”, và gọi Faris là “cô”.",
+  "delta_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.3/SgreViPatch_delta_v1.0.3.zip",
+  "delta_size": 23763402,
+  "delta_sha256": "e6f28bb01d7ef2292553adf50d4d17335fcae100aa1601f6f7c7648ed635dfcc",
+  "full_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.3/SteinsGate_REBOOT_VietHoa_Installer_v1.0.3.exe",
+  "full_size": 418930117,
+  "full_sha256": "1e0164113fa80d129f7dc0ae40b814ee5925971559afc1cfba30f28456d64ccf"
 }
