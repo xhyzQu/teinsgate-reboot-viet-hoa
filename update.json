@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "published": "2026-12-27",
-  "notes": "Bản cập nhật v1.0.3: sửa 6 nhóm lỗi xưng hô và thuật ngữ — Tennouji dùng “mày/tao”, Suzuha–Nae dùng “chị/em”, Okabe tự thoại dùng “ngươi/ta”, đổi “Cánh cửa của Đá Định mệnh” thành “Steins Gate”, Okabe gọi Luka là “anh/em”, và gọi Faris là “cô”.",
-  "delta_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.3/SgreViPatch_delta_v1.0.3.zip",
-  "delta_size": 23763402,
-  "delta_sha256": "e6f28bb01d7ef2292553adf50d4d17335fcae100aa1601f6f7c7648ed635dfcc",
-  "full_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.3/SteinsGate_REBOOT_VietHoa_Installer_v1.0.3.exe",
-  "full_size": 418930117,
-  "full_sha256": "1e0164113fa80d129f7dc0ae40b814ee5925971559afc1cfba30f28456d64ccf"
+  "version": "1.0.4",
+  "published": "2026-12-28",
+  "notes": "Bản cập nhật v1.0.4: sửa thêm xưng hô và thuật ngữ — Suzuha gọi Itaru là “bố” và xưng “con”, Okabe xưng “chú” khi nói với Nae, đổi “dân đời thực” thành “normie”, Rintaro cảm ơn bố Faris bằng “Cảm ơn bác ạ.”, sửa lời bố Faris về quản gia Kuroki, và Mayuri xưng “con” khi nói với bà.",
+  "delta_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.4/SgreViPatch_delta_v1.0.4.zip",
+  "delta_size": 24185449,
+  "delta_sha256": "735317fc00a0feab7d87a507f187f797c6540cc6f90907243a33e10f2ebf25c6",
+  "full_url": "https://github.com/xhyzQu/teinsgate-reboot-viet-hoa/releases/download/v1.0.4/SteinsGate_REBOOT_VietHoa_Installer_v1.0.4.exe",
+  "full_size": 418930216,
+  "full_sha256": "4da45b56ec68ce80fffc68f5fbe8103de0ab0f0366ecc13b7c8024129f33d6c1"
 }
